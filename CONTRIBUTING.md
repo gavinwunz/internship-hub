@@ -2,6 +2,15 @@
 
 Thanks for helping keep this the best single map to tech-internship resources! 🎯
 
+## 🟢 New here? Start with these
+
+- Browse issues labeled [**good first issue**](https://github.com/gavinwunz/internship-hub/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) — each one is a small, self-contained change (fix a link, update a deadline, add one resource).
+- A bot checks every link weekly and files broken ones as issues — fixing one is a perfect first PR.
+- Comment "I'll take this" on an issue so nobody duplicates your work. No need to wait for a reply.
+- **One change per PR.** Small PRs get reviewed and merged within a few days.
+
+You'll be credited in the [contributors list](https://github.com/gavinwunz/internship-hub/graphs/contributors). 🎉
+
 ## What belongs here
 
 A resource is a good fit if it's **all three**:
@@ -29,7 +38,15 @@ Be specific about *what it covers* and *who it's for*.
 
 ## Reporting a dead or outdated link
 
-Open an **Issue** (or a PR) noting the broken link — that's a hugely valuable contribution too.
+Use the **[dead-link issue form](https://github.com/gavinwunz/internship-hub/issues/new?template=dead-link.yml)** (or just open a PR with the fix) — that's a hugely valuable contribution too.
+
+## Deadlines
+
+`DEADLINES.md` goes stale fast. If you see an application open or close, use the **[deadline form](https://github.com/gavinwunz/internship-hub/issues/new?template=deadline-update.yml)** or PR the change with a source link (official careers page preferred).
+
+## Disclosure
+
+If you built or work on the resource you're adding, say so in the PR. Self-promotion is fine when the resource is genuinely free and useful; undisclosed promotion will be closed.
 
 ## Code of conduct
 

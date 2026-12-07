@@ -1,0 +1,23 @@
+name: "🗓️ Update a deadline"
+description: An application window in DEADLINES.md opened, closed, or changed
+labels: ["documentation", "good first issue"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company & role
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Opens / closes
+      placeholder: "Opened Aug 1 2026, rolling; closes Oct 15 2026"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link (official careers page preferred)
+    validations:
+      required: true

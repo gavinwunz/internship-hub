@@ -1,0 +1,16 @@
+name: "🔗 Report a dead or outdated link"
+description: A link is broken, archived, or points to a stale recruiting cycle
+labels: ["bug", "good first issue"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Which link?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong, and what should replace it (if you know)?
+    validations:
+      required: true

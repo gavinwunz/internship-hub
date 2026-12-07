@@ -1,0 +1,44 @@
+name: "➕ Suggest a resource"
+description: Propose a free, maintained resource for the hub (or just open a PR directly!)
+labels: ["enhancement"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which section?
+      options:
+        - Live internship trackers
+        - International & regional
+        - Interview preparation
+        - System design
+        - Resume & applications
+        - Build a portfolio via open source
+        - Networking & cold outreach
+        - Deadline timeline (DEADLINES.md)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: One-line "why it's useful"
+      description: Be specific about what it covers and who it's for.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: It's free (no paywall, no referral-farming links)
+          required: true
+        - label: It's actively maintained (updated in the last ~6 months) or an evergreen classic
+          required: true
+        - label: I'm not affiliated with it, or I've disclosed my affiliation below
+          required: true
