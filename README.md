@@ -68,15 +68,13 @@ These repos are auto-updated daily/hourly with real, open postings. **Star them,
 | **[vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships)** | SWE + off-season + new grad | Maintained by Vansh & Ouckah; includes a dedicated **[off-season list](https://github.com/vanshb03/Summer2027-Internships/blob/dev/OFFSEASON_README.md)**. |
 | **[speedyapply/2027-SWE-College-Jobs](https://github.com/speedyapply/2027-SWE-College-Jobs)** | SWE internships + new grad | Daily updates, prioritizes postings from the last 120 days. FAANG+/Quant/Other tiers. |
 | **[speedyapply/2027-AI-College-Jobs](https://github.com/speedyapply/2027-AI-College-Jobs)** | AI/ML & Data Science roles | Same engine as above, focused on ML/DS. |
-| **[jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship)** | SWE internships | Curated from a large daily-updated job pool. |
-| **[jobright-ai/2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad)** | New grad SWE | For when the internship becomes a full-time hunt. |
 | **[zshah101/Automated-List...Internships](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships)** | Auto-scraped internships | Pulls from 4,300+ job boards every ~30 min, with **visa-sponsorship / H-1B** flags. |
 | **[sndsh404/summer-2027-internships](https://github.com/sndsh404/summer-2027-internships)** | SWE, ML, hardware, quant, PM | US-focused, off-season friendly, regularly updated. |
 
 > 💡 **Pro move:** Click **Watch → Custom → Releases/Commits** on 2–3 of these so new listings hit your inbox. Combine a curated list (Simplify) with an auto-scraper (zshah101) to catch both quality and coverage.
 
 **📦 Archived (Summer 2026 cycle, still useful for company research):**
-[SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) · [vanshb03/Summer2026-Internships](https://github.com/vanshb03/Summer2026-Internships)
+[SimplifyJobs/Summer2026-Internships](https://github.com/SimplifyJobs/Summer2026-Internships) · [vanshb03/Summer2026-Internships](https://github.com/vanshb03/Summer2026-Internships) · [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) · [jobright-ai/2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad)
 
 ---
 
@@ -89,8 +87,6 @@ A near-exhaustive index of GitHub repos in this space, so you can pick your favo
 - [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) — SWE + [off-season](https://github.com/vanshb03/Summer2027-Internships/blob/dev/OFFSEASON_README.md) + new grad
 - [speedyapply/2027-SWE-College-Jobs](https://github.com/speedyapply/2027-SWE-College-Jobs) — SWE, daily
 - [speedyapply/2027-AI-College-Jobs](https://github.com/speedyapply/2027-AI-College-Jobs) — AI/ML & Data Science
-- [jobright-ai/2026-Software-Engineer-Internship](https://github.com/jobright-ai/2026-Software-Engineer-Internship) — SWE internships
-- [jobright-ai/2026-Software-Engineer-New-Grad](https://github.com/jobright-ai/2026-Software-Engineer-New-Grad) — new grad SWE
 - [zshah101/Automated-List...Internships](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships) — auto-scraped, 4,300+ boards, visa flags
 - [sndsh404/summer-2027-internships](https://github.com/sndsh404/summer-2027-internships) — US, off-season friendly
 
