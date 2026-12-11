@@ -14,13 +14,13 @@
 
 ---
 
-## 🚨 Closing soonest — apply this week (as of Aug 20, 2026)
+## 🚨 Closing-soon snapshot — initially compiled Aug 20, 2026
 
-These have the nearest *effective* deadlines. If you do nothing else, do these first.
+These had the nearest *effective* deadlines in the August snapshot. JPMorgan's status below was rechecked on Dec 11, 2026.
 
 | Company | Effective deadline | Why now |
 |---|---|---|
-| **JPMorgan** (US Markets Summer Analyst) | **~Oct 1, 2026** (stated) | One of the few real posted dates. IB roles already closed. |
+| **JPMorgan** (2027 Markets Summer Analyst Program — Research, US) | **Closed: Nov 9, 2026** | Its [official posting](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690282) listed an apply-before date of Nov 9; checked Dec 11, 2026. |
 | **Goldman Sachs** (Americas Summer Analyst, incl. Engineering) | **~Oct 4, 2026** (stated) | Opened ~Aug 15; rolling within that window. |
 | **Citadel / Citadel Securities** | No deadline, but **~70% of offers signed by mid-Oct** | Live since early July. Seats fill continuously. |
 | **Jane Street** (SWE / Quant Trading) | No deadline, but **interview calendars fill by late Oct** | Live since ~July 12. Recruits fast. |
@@ -75,12 +75,12 @@ Quant firms recruit **~a year behind banks** — Summer 2027 postings went live 
 
 ## 🏦 Finance / Banking (Engineering & Quant tracks)
 
-> ⚠️ Traditional **IB / Sales & Trading** summer 2027 analyst roles largely **opened *and closed* Dec 2025 – Jan 2026** — those are gone. **Quant, engineering, and Markets tracks run later** and are the live opportunities now.
+> ⚠️ Traditional **IB / Sales & Trading** summer 2027 analyst roles largely **opened *and closed* Dec 2025 – Jan 2026** — those are gone. **Quant, engineering, and Markets postings run later; check each role's current status below.**
 
 | Firm | Opens / status | Effective deadline | Notes |
 |---|---|---|---|
 | **Goldman Sachs** (Summer Analyst, 19 divisions incl. Engineering) | Opens **~Aug 15, 2026** | **~Oct 4, 2026** (stated) | Rolling within window; apply first 2–3 weeks. |
-| **JPMorgan** (US Markets Summer Analyst) | Live | **~Oct 1, 2026** (stated) | US IB closed ~Jul 2026; APAC/EMEA IB into Sep. |
+| **JPMorgan** (**2027 Markets Summer Analyst Program — Research**, US) | **Closed: Nov 9, 2026** | The [official posting](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690282) listed **Apply Before Nov 9, 2026, 05:00 AM**; checked Dec 11, 2026. |
 | **Morgan Stanley** (Quant) | Quant opens later than IB | Varies by role/region | IB closed ~Jan 2026; quant tracks live later. |
 
 ---
@@ -97,7 +97,7 @@ Quant firms recruit **~a year behind banks** — Summer 2027 postings went live 
 
 <div align="center">
 
-*Dates compiled Aug 20, 2026 from public trackers & hiring guides. Not official. Corrections welcome via [PR](CONTRIBUTING.md).*
+*Timeline initially compiled Aug 20, 2026 from public trackers & hiring guides. The JPMorgan Research Summer Analyst row was checked against the [official posting](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210690282) on Dec 11, 2026. Corrections welcome via [PR](CONTRIBUTING.md).*
 
 **[⬅ Back to the Hub](README.md)**
 
